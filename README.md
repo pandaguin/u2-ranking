@@ -2,6 +2,12 @@
 
 A static, browser-local U2 album ranking tool. Publish `dist/` using the existing project in `.openai/hosting.json`.
 
+## GitHub Pages
+
+Public website: https://pandaguin.github.io/u2-ranking/
+
+The GitHub Pages workflow publishes `dist/` automatically when it or the workflow changes on `main`. It can also be run manually from the repository's Actions tab. No installation or build is required.
+
 ## Run locally
 
 ```sh
